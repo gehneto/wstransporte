@@ -1,0 +1,219 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <title>Ws Transporte Pedrosa Ltda</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Ws Transporte Pedrosa Ltda – Transporte rodoviário coletivo de passageiros sob regime de fretamento em Sabará - MG.">
+
+  <!-- FAVICON -->
+  <link rel="icon" type="image/png" href="https://postimg.cc/67NHj5Kc">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+
+  <style>
+    :root{
+      --primary:#1f2937;
+      --accent:#0ea5a4;
+      --bg:#ffffff;
+      --bg-alt:#f9fafb;
+      --text:#111827;
+      --text-light:#6b7280;
+      --border:#e5e7eb;
+    }
+    *{margin:0;padding:0;box-sizing:border-box}
+    body{
+      font-family:'Inter',sans-serif;
+      background:var(--bg);
+      color:var(--text);
+      line-height:1.6;
+    }
+    a{text-decoration:none;color:inherit}
+    img{max-width:100%;display:block}
+
+    header{
+      position:sticky;top:0;z-index:100;
+      background:#fff;border-bottom:1px solid var(--border);
+    }
+    .header-container{
+      max-width:1200px;margin:auto;padding:1.2rem 2rem;
+      display:flex;align-items:center;justify-content:space-between;
+    }
+    .logo{
+      font-size:1.4rem;font-weight:800;letter-spacing:-0.02em;
+    }
+    nav ul{list-style:none;display:flex;gap:2rem}
+    nav a{font-size:.9rem;font-weight:500;color:var(--text-light)}
+    nav a:hover{color:var(--text)}
+
+    .hero{background:var(--bg-alt)}
+    .hero-container{
+      max-width:1200px;margin:auto;padding:5rem 2rem;
+      display:grid;grid-template-columns:1.2fr .8fr;gap:3rem;align-items:center;
+    }
+    .hero h1{
+      font-size:2.8rem;line-height:1.2;margin-bottom:1.2rem;
+    }
+    .hero p{
+      font-size:1.05rem;color:var(--text-light);
+      margin-bottom:2rem;max-width:520px;
+    }
+    .btn{
+      display:inline-block;padding:.9rem 1.6rem;
+      border-radius:.4rem;background:var(--accent);
+      color:#fff;font-weight:600;font-size:.9rem;
+    }
+
+    section{padding:4.5rem 2rem}
+    .container{max-width:1200px;margin:auto}
+
+    .section-title{text-align:center;margin-bottom:3rem}
+    .section-title h2{font-size:2rem;margin-bottom:.6rem}
+    .section-title p{color:var(--text-light);max-width:600px;margin:auto}
+
+    .services{
+      display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));
+      gap:2rem;
+    }
+    .service-card{
+      border:1px solid var(--border);
+      border-radius:.6rem;padding:2rem;background:#fff;
+    }
+    .service-card h3{font-size:1.1rem;margin-bottom:.6rem}
+    .service-card p{color:var(--text-light);font-size:.95rem}
+
+    .portfolio{
+      display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));
+      gap:2rem;
+    }
+    .portfolio img{border-radius:.6rem}
+
+    .contact-form{
+      max-width:520px;
+      margin:0 auto;
+      border:1px solid var(--border);
+      border-radius:.6rem;
+      padding:2rem;
+      background:#fff;
+    }
+    .contact-form input,
+    .contact-form textarea{
+      width:100%;padding:.9rem;margin-bottom:1rem;
+      border:1px solid var(--border);border-radius:.4rem;
+      font-family:inherit;
+    }
+    .contact-form button{border:none;cursor:pointer;width:100%}
+
+    footer{
+      border-top:1px solid var(--border);
+      padding:2.5rem 2rem;background:#fff;
+    }
+    .footer-container{
+      max-width:1200px;margin:auto;text-align:center;
+      font-size:.85rem;color:var(--text-light);
+    }
+
+    @media(max-width:900px){
+      .hero-container{grid-template-columns:1fr}
+      nav ul{gap:1.2rem}
+    }
+  </style>
+</head>
+
+<body>
+
+<header>
+  <div class="header-container">
+    <div class="logo">WP.</div>
+    <nav>
+      <ul>
+        <li><a href="#inicio">Início</a></li>
+        <li><a href="#servicos">Serviços</a></li>
+        <li><a href="#portfolio">Portfólio</a></li>
+        <li><a href="#contato">Contato</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<section class="hero" id="inicio">
+  <div class="hero-container">
+    <div>
+      <h1>Transporte seguro e confiável.</h1>
+      <p>
+        Transporte rodoviário coletivo de passageiros sob regime de fretamento,
+        com foco em segurança, pontualidade e conforto.
+      </p>
+      <a href="#contato" class="btn">Solicitar Orçamento</a>
+    </div>
+    <div>
+      <img src="https://images.pexels.com/photos/2199293/pexels-photo-2199293.jpeg" alt="">
+    </div>
+  </div>
+</section>
+
+<section id="servicos">
+  <div class="container">
+    <div class="section-title">
+      <h2>Nossos Serviços</h2>
+      <p>Mobilidade com responsabilidade e qualidade.</p>
+    </div>
+    <div class="services">
+      <div class="service-card">
+        <h3>Fretamento Municipal</h3>
+        <p>Transporte coletivo sob demanda para empresas e instituições.</p>
+      </div>
+      <div class="service-card">
+        <h3>Transporte de Passageiros</h3>
+        <p>Veículos adequados e motoristas capacitados.</p>
+      </div>
+      <div class="service-card">
+        <h3>Atendimento Personalizado</h3>
+        <p>Soluções sob medida para cada necessidade.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="portfolio" style="background:var(--bg-alt)">
+  <div class="container">
+    <div class="section-title">
+      <h2>Portfólio</h2>
+      <p>Experiência, confiança e compromisso.</p>
+    </div>
+    <div class="portfolio">
+      <img src="https://i.postimg.cc/dtPvsFJB/branding.jpg">
+      <img src="https://i.postimg.cc/K8QyDgBL/que-e-planejamento-est.jpg">
+      <img src="https://i.postimg.cc/FRk5vWqM/ximagem-varejo-o-guia-completo-de-estrategias-para-o-marketing-de-varejo-jpg-pagespeed-ic-8Gp-WxvU8.jpg">
+    </div>
+  </div>
+</section>
+
+<section id="contato">
+  <div class="container">
+    <div class="section-title">
+      <h2>Contato</h2>
+      <p>Entre em contato para mais informações.</p>
+    </div>
+    <form class="contact-form">
+      <input type="text" placeholder="Nome" required>
+      <input type="email" placeholder="E-mail" required>
+      <textarea rows="4" placeholder="Mensagem" required></textarea>
+      <button class="btn">Enviar Mensagem</button>
+    </form>
+  </div>
+</section>
+
+<footer>
+  <div class="footer-container">
+    <p><strong>WS TRANSPORTE PEDROSA LTDA</strong></p>
+    <p>CNPJ: 64.029.980/0001-38</p>
+    <p>R Carvalho de Brito, 750 – Vila Eugênio Rossi – Sabará / MG – CEP 34585-570</p>
+    <p>© 2026 Ws Transporte Pedrosa Ltda. Todos os direitos reservados.</p>
+  </div>
+</footer>
+
+</body>
+</html>
